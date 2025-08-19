@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="main.js" />
+  </head>
+  <body>
+    <script>
+      // 1-Write a program that allow to user enter number then printit
+      var number = Number(prompt("Enter your Number"));
+      alert(number);
+
+      /* 2-Write a program that take number from user then print yes if that number can divide by 3
+             and 4 otherwise print no */
+
+      var num = Number(prompt("Enter your Number"));
+      if (num % 3 === 0 && num % 4 === 0) {
+        alert("yes");
+      } else {
+        alert("no");
+      }
+      // 3- Write a program that allows the user to insert 2 integers then print the max
+      var num1 = Number(prompt("Enter Your First Number"));
+      var num2 = Number(prompt("Enter Your scoend Number"));
+
+      if (num1 > num2) {
+        alert(num1);
+      } else {
+        alert(num2);
+      }
+      /*  4-Write a program that allows the user to insert an integer then print negative if it is
+           negative number otherwise print positive.
+      */
+      var number = Number(prompt("Enter Your  Number"));
+      if (number < 0) {
+        alert("negative");
+      } else {
+        alert("positive");
+      }
+
+      /*   5-Write a program that take 3 integers from user then print the max element
+             and the min element. */
+
+      var num1 = Number(prompt("Enter Your First Number"));
+      var num2 = Number(prompt("Enter Your scoend Number"));
+      var num3 = Number(prompt("Enter Your third Number"));
+
+      var max = num1;
+      var min = num1;
+
+      if (num2 > max) {
+        max = num2;
+      }
+      if (num3 > max) {
+        max = num3;
+      }
+
+      if (num2 < min) {
+        min = num2;
+      }
+      if (num3 < min) {
+        min = num3;
+      }
+
+      alert("Max element is: " + max);
+      alert("Min element is: " + min);
+
+      /*  6-Write a program that allows the user to insert integer number then
+           check If a number is oven or odd */
+
+      var number = Number(prompt("Enter Your Number"));
+
+      if (number % 2 === 0) {
+        alert("Even");
+      } else {
+        alert("odd");
+      }
+
+      /*   7-Write a program that take character from user then if it is vowel chars (a,e,I,o,u)
+            then print vowel otherwise print consonant */
+
+      var char = prompt("enter yout char");
+
+      if (char === "a") {
+        alert("vowel");
+      } else if (char === "e") {
+        alert("vowel");
+      } else if (char === "l") {
+        alert("vowel");
+      } else if (char === "o") {
+        alert("vowel");
+      } else if (char === "u") {
+        alert("vowel");
+      } else {
+        alert("consonant");
+      }
+      /*   8-Writeaprogramthat allowsusertoinsertintegerthenprintallnumbersbetween1to
+      that’s number */
+      var number = Number(prompt(" for Enter Your Number"));
+
+      for (var i = 0; i <= number; i++) {
+        alert(i);
+      }
+
+      // 9-Write a program that allows userto insert integerthen print a multiplication table up to 12.
+
+      var number = Number(prompt("Enter Your Number"));
+
+      for (var i = 0; i <= 12; i++) {
+        alert(i * number);
+      }
+
+      // 10-Writeaprogramthattaketwointegersthenprintthepower
+
+      var num1 = Number(prompt("Enter Your First Number"));
+      var num2 = Number(prompt("Enter Your scoend Number"));
+      var y = num1 ** num2;
+      alert(y);
+      /* 11- Write a program to enter marks of five subjects and calculate total, average and
+        percentage. */
+
+      var sub1 = Number(prompt("Enter marks for subject 1:"));
+      var sub2 = Number(prompt("Enter marks for subject 2:"));
+      var sub3 = Number(prompt("Enter marks for subject 3:"));
+      var sub4 = Number(prompt("Enter marks for subject 4:"));
+      var sub5 = Number(prompt("Enter marks for subject 5:"));
+
+      var total = sub1 + sub2 + sub3 + sub4 + sub5;
+
+      var average = total / 5;
+
+      var percentage = (total / 500) * 100;
+
+      alert("Total Marks: " + total);
+      alert("Average Marks: " + average);
+      alert("Percentage: " + percentage + "%");
+
+      /*       12-13-Write a program to input month number and print number of days in that
+          month. */
+
+      var month = Number(prompt("Enter month number (1-12):"));
+
+      if (
+        month === 1 ||
+        month === 3 ||
+        month === 5 ||
+        month === 7 ||
+        month === 8 ||
+        month === 10 ||
+        month === 12
+      ) {
+        alert("31 days");
+      } else if (month === 4 || month === 6 || month === 9 || month === 11) {
+        alert("30 days");
+      } else if (month === 2) {
+        alert("28 or 29 days (February)");
+      } else {
+        alert("Invalid month number");
+      }
+
+      /*       13- Write a program to input marks of five subjects
+              Physics, Chemistry, Biology, Mathematics and Computer
+            Find percentage and grade
+            Percentage >= 90%: Grad A
+            Percentage >= 80%: Grad B
+            Percentage >= 70%: Grad C
+            Percentage >= 60%: Grad D
+            Percentage >= 40%: Grad E
+             Percentage < 40%: Grad F */
+
+      var physics = Number(prompt("Enter Physics marks:"));
+      var chemistry = Number(prompt("Enter Chemistry marks:"));
+      var biology = Number(prompt("Enter Biology marks:"));
+      var mathematics = Number(prompt("Enter Mathematics marks:"));
+      var computer = Number(prompt("Enter Computer marks:"));
+
+      var total = physics + chemistry + biology + mathematics + computer;
+
+      var percentage = (total / 500) * 100;
+
+      var grade;
+
+      if (percentage >= 90) {
+        grade = "A";
+      } else if (percentage >= 80) {
+        grade = "B";
+      } else if (percentage >= 70) {
+        grade = "C";
+      } else if (percentage >= 60) {
+        grade = "D";
+      } else if (percentage >= 40) {
+        grade = "E";
+      } else {
+        grade = "F";
+      }
+
+      alert("Total Marks: " + total);
+      alert("Percentage: " + percentage + "%");
+      alert("Grade: " + grade);
+
+      
+
+
+    </script>
+  </body>
+</html>
